@@ -1,0 +1,72 @@
+.order-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  background-color: #fff;
+  color: #1f2937;
+  border-left: 6px solid #22c55e;
+}
+.order-card--in-development {
+  border-left-color: #f59e0b;
+}
+.order-card--new {
+  border-left-color: #cbbaff;
+}
+.order-card__name-order {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+}
+.order-card__name-customer {
+  margin: 0;
+}
+.order-card__price {
+  margin: 0;
+}
+
+.order-card__status {
+  margin: 0;
+  font-size: 14px;
+  color: #6b7280;
+}
+.order-card__menu {
+  display: flex;
+  gap: 8px;
+}
+.order-card__quantity {
+  margin: 0;
+}
+.order-card__button {
+  background: #ececec;
+  border: 1px solid #979797;
+  border-radius: 4px;
+  width: 100%;
+  cursor: pointer;
+  padding: 5px;
+}
+.order-card__form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.order-card__input {
+  border: 1px solid #979797;
+  padding: 5px;
+  border-radius: 4px;
+}
+.order-card__list {
+  list-style: decimal;
+  list-style-position: inside;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  gap: 5px;
+}
+.order-card__item {
+  margin: 0;
+  padding: 0;
+}

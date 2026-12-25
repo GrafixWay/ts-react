@@ -1,0 +1,10 @@
+.order-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 400px;
+  margin: 40px auto;
+}
+p {
+  margin: 0;
+}
