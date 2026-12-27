@@ -1,0 +1,17 @@
+.posts__list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  text-align: center;
+  list-style-position: inside;
+}
+@media (max-width: 900px) {
+  .posts__list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .posts__list {
+    grid-template-columns: 1fr;
+  }
+}
